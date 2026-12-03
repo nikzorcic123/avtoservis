@@ -1,0 +1,136 @@
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-lg);
+    align-items: start;
+}
+
+.contact-info-card,
+.contact-form-card {
+    background-color: var(--color-surface);
+    padding: var(--space-lg);
+    border-radius: var(--radius-md);
+    border: 1px solid var(--color-border);
+    box-shadow: var(--shadow-sm);
+}
+
+.contact-address {
+    font-style: normal;
+    line-height: 1.75;
+}
+
+.urgent-phone {
+    display: inline-block;
+    margin-block: var(--space-xs);
+    padding: var(--space-xs) var(--space-sm);
+    background-color: #FFF7ED;
+    border-left: 4px solid var(--color-secondary);
+    border-radius: var(--radius-sm);
+}
+
+/* Oblikovanje obrazca */
+.service-form fieldset {
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    padding: var(--space-md);
+    margin-inline: 0;
+    margin-bottom: var(--space-lg);
+    background-color: var(--color-bg);
+}
+
+.service-form legend {
+    font-weight: 700;
+    color: var(--color-primary);
+    padding-inline: var(--space-sm);
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+}
+
+.form-group {
+    margin-bottom: var(--space-md);
+}
+
+.form-group:last-child {
+    margin-bottom: 0;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: var(--space-xs);
+    color: var(--color-text);
+}
+
+.service-form input[type="text"],
+.service-form input[type="email"],
+.service-form input[type="tel"],
+.service-form select,
+.service-form textarea {
+    width: 100%;
+    padding: 0.65rem 0.75rem;
+    font-family: inherit;
+    font-size: 1rem;
+    color: var(--color-text);
+    background-color: var(--color-surface);
+    border: 2px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.service-form textarea {
+    resize: vertical;
+    min-height: 7.5rem;
+}
+
+/* Jasno vidno stanje fokusa */
+.service-form input:focus,
+.service-form select:focus,
+.service-form textarea:focus {
+    outline: none;
+    border-color: var(--color-focus);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.25);
+}
+
+/* Potrditveno polje */
+.checkbox-group {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-sm);
+}
+
+.checkbox-group input[type="checkbox"] {
+    width: 1.2rem;
+    height: 1.2rem;
+    margin-top: 0.2rem;
+    flex-shrink: 0;
+    accent-color: var(--color-primary);
+}
+
+.checkbox-group label {
+    margin-bottom: 0;
+    font-weight: 500;
+    font-size: 0.95rem;
+}
+
+/* Gumbi obrazca */
+.form-actions {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+    margin-bottom: 0;
+}
+
+@media (min-width: 48rem) { /* 768px */
+    .form-actions {
+        flex-direction: row;
+    }
+}
+
+@media (min-width: 64rem) { /* 1024px (pokriva tudi 1440px) */
+    .contact-layout {
+        grid-template-columns: 1fr 1.6fr;
+        gap: var(--space-xl);
+    }
+}

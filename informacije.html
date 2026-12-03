@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Praktične informacije, lokacija v Malečniku, delovni čas in okvirni cenik storitev avtoservisa.">
+    <title>Avtoservis Stjepan Kostanjevec s.p. - Praktične informacije</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/informacije.css">
+    <script src="js/kalkulator.js" defer></script>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="brand">
+                <h1>Praktične informacije za stranke</h1>
+            </div>
+            <nav class="main-nav" aria-label="Glavna navigacija">
+                <ul>
+                    <li><a href="index.html">Začetna stran</a></li>
+                    <li><a href="dejavnost.html">O dejavnosti</a></li>
+                    <li><a href="informacije.html" class="active" aria-current="page">Praktične informacije</a></li>
+                    <li><a href="kontakt.html">Kontakt</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="location-card">
+            <h2>Lokacija in dostop</h2>
+            <p>Delavnica se nahaja na naslovu <strong class="highlight-address">Nebova 10, 2229 Malečnik</strong>. Do nas je enostaven dostop z avtomobilom, pred delavnico pa je zagotovljen prostor za odstavitev okvarjenega vozila.</p>
+        </section>
+
+        <section class="pricing-section">
+            <h2>Delovni čas in okvirni cenik storitev</h2>
+            <p>V spodnji tabeli so navedeni redni delovni čas delavnice, okvirne cene storitev ter urnik pomoči na cesti.</p>
+
+            <div class="table-responsive">
+                <table class="pricing-table">
+                    <caption>Pregled delovnega časa in okvirnih cen storitev</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Vrsta storitve</th>
+                            <th scope="col">Urnik / Časovni okvir</th>
+                            <th scope="col">Okvirna cena</th>
+                            <th scope="col">Opombe</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="service-name">Redni servis (menjava olja in filtrov)</td>
+                            <td>Ponedeljek – Petek (8:00 – 16:00)</td>
+                            <td class="price-cell">od 40,00 EUR (brez materiala)</td>
+                            <td>Po predhodnem naročilu</td>
+                        </tr>
+                        <tr>
+                            <td class="service-name">Računalniška diagnostika</td>
+                            <td>Ponedeljek – Petek (8:00 – 16:00)</td>
+                            <td class="price-cell">30,00 EUR</td>
+                            <td>Hitri pregled napak</td>
+                        </tr>
+                        <tr>
+                            <td class="service-name">Premontaža in centriranje pnevmatik</td>
+                            <td>Ponedeljek – Sobota</td>
+                            <td class="price-cell">od 40,00 EUR (komplet 4)</td>
+                            <td>Sezonska akcija</td>
+                        </tr>
+                        <tr class="row-urgent">
+                            <td class="service-name">Dežurna pomoč na cesti</td>
+                            <td><strong>Vsak dan (0:00 – 24:00)</strong></td>
+                            <td class="price-cell">Po dogovoru / ceniku</td>
+                            <td><span class="badge-urgent">Interventni klic</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="pricing-section">
+            <h2>Kalkulator porabe in stroška goriva</h2>
+            <form id="kalkulator-goriva">
+                <p>
+                    <label for="razdalja-km">Razdalja do servisa (km):</label><br>
+                    <input type="number" id="razdalja-km" min="1" step="any" required placeholder="npr. 50">
+                </p>
+                <p>
+                    <label for="poraba-100km">Povprečna poraba vozila (l / 100 km):</label><br>
+                    <input type="number" id="poraba-100km" min="0.1" step="any" required placeholder="npr. 6.5">
+                </p>
+                <p>
+                    <button type="submit" class="btn btn-primary">Izračunaj</button>
+                </p>
+            </form>
+            <p id="rezultat-kalkulatorja"></p>
+        </section>
+
+        <section class="booking-note">
+            <h2>Naročanje na servis</h2>
+            <p>Za redne servise in popravila priporočamo predhodni telefonski dogovor ali oddajo povpraševanja prek spletnega obrazca, da se izognemo čakalnim vrstam.</p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <hr>
+            <p><small>&copy; 2026 Avtoservis in pomoč na cesti Stjepan Kostanjevec s.p. Vse pravice pridržane.</small></p>
+        </div>
+    </footer>
+
+</body>
+</html>

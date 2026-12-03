@@ -1,0 +1,88 @@
+
+.intro-block,
+.services-block,
+.roadside-block {
+    background-color: var(--color-surface);
+    padding: var(--space-lg);
+    border-radius: var(--radius-md);
+    border: 1px solid var(--color-border);
+    box-shadow: var(--shadow-sm);
+}
+
+.intro-block {
+    border-left: 5px solid var(--color-primary);
+}
+
+.intro-block p:last-child {
+    margin-bottom: 0;
+    font-size: 1.05rem;
+}
+
+/* Oblikovan seznam storitev */
+.styled-service-list {
+    list-style: none;
+    padding: 0;
+    margin: var(--space-md) 0 0 0;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-sm);
+}
+
+.styled-service-list li {
+    position: relative;
+    padding: var(--space-md) var(--space-md) var(--space-md) 2.5rem;
+    background-color: var(--color-bg);
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--color-border);
+    font-weight: 500;
+}
+
+.styled-service-list li::before {
+    content: "✓";
+    position: absolute;
+    left: var(--space-md);
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--color-secondary);
+    font-weight: 800;
+    font-size: 1.15rem;
+}
+
+/* Kombinacija slike in besedila */
+.split-media-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-lg);
+    align-items: center;
+    margin-top: var(--space-md);
+}
+
+.split-figure {
+    margin: 0;
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+    border: 1px solid var(--color-border);
+    background-color: var(--color-bg);
+}
+
+.split-figure img {
+    width: 100%;
+    object-fit: cover;
+}
+
+.split-figure figcaption {
+    padding: var(--space-sm) var(--space-md);
+    font-size: 0.875rem;
+    color: var(--color-text-muted);
+}
+
+@media (min-width: 48rem) { /* 768px */
+    .styled-service-list {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--space-md);
+    }
+
+    .split-media-layout {
+        grid-template-columns: 1.1fr 0.9fr;
+    }
+}

@@ -1,0 +1,292 @@
+
+:root {
+    /* Barvna paleta */
+    --color-primary: #1B365D;        
+    --color-primary-dark: #11233D;   
+    --color-secondary: #E65100;      
+    --color-secondary-dark: #BF360C; 
+    
+    /* Nevtralne barve */
+    --color-bg: #F4F6F9;             /* Svetlo sivo ozadje strani */
+    --color-surface: #FFFFFF;        /* Bela površina kartic */
+    --color-text: #1F2937;           /* Temno sivo besedilo za visok kontrast */
+    --color-text-muted: #4B5563;     /* Sekundarno besedilo */
+    --color-border: #D1D5DB;         /* Obrobe kartic, tabel in polj */
+    --color-focus: #2563EB;          /* Jasen fokusni obroč za dostopnost */
+
+    /* Tipografija */
+    --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --font-size-base: 1rem;          /* 16px */
+    --line-height-base: 1.6;
+
+    /* Sistem razmikov (Spacing scale) */
+    --space-xs: 0.25rem;   /* 4px */
+    --space-sm: 0.5rem;    /* 8px */
+    --space-md: 1rem;      /* 16px */
+    --space-lg: 1.5rem;    /* 24px */
+    --space-xl: 2.5rem;    /* 40px */
+    --space-2xl: 3.5rem;   /* 56px */
+
+    /* Postavitev in obrobe */
+    --container-max: 72rem; /* 1152px */
+    --radius-sm: 0.375rem;
+    --radius-md: 0.625rem;
+    --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08);
+    --shadow-md: 0 4px 12px rgba(27, 54, 93, 0.1);
+}
+
+/* Ponastavitev in box-sizing */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 100%;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-sans);
+    font-size: var(--font-size-base);
+    line-height: var(--line-height-base);
+    color: var(--color-text);
+    background-color: var(--color-bg);
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Osnovna tipografska hierarhija */
+h1, h2, h3 {
+    color: var(--color-primary);
+    line-height: 1.25;
+    margin-top: 0;
+}
+
+h1 {
+    font-size: 1.5rem;
+    margin-bottom: var(--space-xs);
+}
+
+h2 {
+    font-size: 1.35rem;
+    margin-bottom: var(--space-md);
+    padding-bottom: var(--space-xs);
+    border-bottom: 3px solid var(--color-secondary);
+    display: inline-block;
+}
+
+h3 {
+    font-size: 1.125rem;
+    margin-bottom: var(--space-sm);
+}
+
+p {
+    margin-top: 0;
+    margin-bottom: var(--space-md);
+}
+
+a {
+    color: var(--color-primary);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 3px;
+}
+
+a:hover {
+    color: var(--color-secondary);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid var(--color-focus);
+    outline-offset: 2px;
+}
+
+/* Vsebnik strani */
+.container {
+    width: 100%;
+    max-width: var(--container-max);
+    margin-inline: auto;
+    padding-inline: var(--space-md);
+}
+
+/* Glava in navigacija (Mobile-first) */
+.site-header {
+    background-color: var(--color-primary);
+    color: var(--color-surface);
+    padding-block: var(--space-md);
+    border-bottom: 4px solid var(--color-secondary);
+}
+
+.site-header h1 {
+    color: var(--color-surface);
+    font-size: 1.35rem;
+}
+
+.site-header .tagline {
+    color: #E2E8F0;
+    font-size: 0.95rem;
+    margin-bottom: var(--space-md);
+}
+
+.main-nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+}
+
+.main-nav a {
+    display: block;
+    color: var(--color-surface);
+    text-decoration: none;
+    font-weight: 600;
+    padding: var(--space-sm) var(--space-md);
+    border-radius: var(--radius-sm);
+    background-color: rgba(255, 255, 255, 0.08);
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.main-nav a:hover {
+    background-color: rgba(255, 255, 255, 0.18);
+    color: var(--color-surface);
+}
+
+.main-nav a.active {
+    background-color: var(--color-secondary);
+    color: var(--color-surface);
+}
+
+/* Glavna vsebina */
+main {
+    flex: 1;
+    padding-block: var(--space-xl);
+}
+
+main section {
+    margin-bottom: var(--space-xl);
+}
+
+main section:last-child {
+    margin-bottom: 0;
+}
+
+/* Skupni gumbi */
+.btn {
+    display: inline-block;
+    font-weight: 700;
+    text-decoration: none;
+    padding: 0.75rem 1.25rem;
+    border-radius: var(--radius-sm);
+    border: 2px solid transparent;
+    cursor: pointer;
+    font-size: 1rem;
+    text-align: center;
+    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-primary {
+    background-color: var(--color-secondary);
+    color: var(--color-surface);
+}
+
+.btn-primary:hover {
+    background-color: var(--color-secondary-dark);
+    color: var(--color-surface);
+}
+
+.btn-secondary {
+    background-color: var(--color-surface);
+    color: var(--color-primary);
+    border-color: var(--color-primary);
+}
+
+.btn-secondary:hover {
+    background-color: var(--color-primary);
+    color: var(--color-surface);
+}
+
+/* Noga strani */
+.site-footer {
+    background-color: var(--color-primary-dark);
+    color: #CBD5E1;
+    padding-block: var(--space-lg);
+    margin-top: auto;
+}
+
+.site-footer hr {
+    border: 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    margin-top: 0;
+    margin-bottom: var(--space-md);
+}
+
+.site-footer p {
+    margin: 0;
+    text-align: center;
+}
+
+/* ==========================================================================
+   Media Queries (768px tablica & 1200px+ namizni zaslon)
+   ========================================================================== */
+
+@media (min-width: 48rem) { /* 768px */
+    .container {
+        padding-inline: var(--space-lg);
+    }
+
+    h1 {
+        font-size: 1.85rem;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+    }
+
+    .site-header h1 {
+        font-size: 1.65rem;
+    }
+
+    .main-nav ul {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: var(--space-sm);
+    }
+
+    .main-nav a {
+        background-color: transparent;
+        border: 1px solid rgba(255, 255, 255, 0.25);
+    }
+}
+
+@media (min-width: 75rem) { /* 1200px (pokriva 1440px) */
+    .header-inner {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: var(--space-lg);
+    }
+
+    .site-header .tagline {
+        margin-bottom: 0;
+    }
+
+    .main-nav ul {
+        flex-wrap: nowrap;
+    }
+}

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kontaktirajte Avtoservis in pomoč na cesti Stjepan Kostanjevec s.p. za servis vozila ali nujno pomoč.">
+    <title>Avtoservis Stjepan Kostanjevec s.p. - Kontakt</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/kontakt.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="brand">
+                <h1>Stopite v stik z nami</h1>
+            </div>
+            <nav class="main-nav" aria-label="Glavna navigacija">
+                <ul>
+                    <li><a href="index.html">Začetna stran</a></li>
+                    <li><a href="dejavnost.html">O dejavnosti</a></li>
+                    <li><a href="informacije.html">Praktične informacije</a></li>
+                    <li><a href="kontakt.html" class="active" aria-current="page">Kontakt</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="contact-layout">
+            <section class="contact-info-card">
+                <h2>Uradni kontaktni podatki</h2>
+                <address class="contact-address">
+                    <strong>Avtoservis in pomoč na cesti Stjepan Kostanjevec s.p.</strong><br>
+                    Nebova 10<br>
+                    2229 Malečnik<br>
+                    Slovenija<br><br>
+                    <span class="contact-item"><strong>Telefon:</strong> <a href="tel:+38631623578">+386 31 623 578</a></span><br>
+                    <span class="contact-item urgent-phone"><strong>Dežurna številka (pomoč na cesti):</strong> <a href="tel:+38641456334">+386 41 456 334</a></span><br>
+                    <span class="contact-item"><strong>E-pošta:</strong> <a href="mailto:info@avtoservis-kostanjevec.si">info@avtoservis-kostanjevec.si</a></span>
+                </address>
+            </section>
+
+            <section class="contact-form-card">
+                <h2>Spletni kontaktni obrazec</h2>
+                <p>Imate vprašanje glede servisa ali želite naročiti termin? Izpolnite spodnji obrazec.</p>
+
+                <form action="#" method="post" class="service-form">
+                    <fieldset>
+                        <legend>Osebni podatki in vozilo</legend>
+
+                        <p class="form-group">
+                            <label for="ime_priimek">Ime in priimek *:</label>
+                            <input type="text" id="ime_priimek" name="ime_priimek" required placeholder="npr. Janez Novak">
+                        </p>
+
+                        <p class="form-group">
+                            <label for="eposta">E-poštni naslov *:</label>
+                            <input type="email" id="eposta" name="eposta" required placeholder="janez.novak@primer.si">
+                        </p>
+
+                        <p class="form-group">
+                            <label for="telefon">Telefonska številka *:</label>
+                            <input type="tel" id="telefon" name="telefon" required placeholder="041 123 456">
+                        </p>
+
+                        <p class="form-group">
+                            <label for="vozilo">Znamka in model vozila:</label>
+                            <input type="text" id="vozilo" name="vozilo" placeholder="npr. Volkswagen Golf">
+                        </p>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Podrobnosti povpraševanja</legend>
+
+                        <p class="form-group">
+                            <label for="razlog">Vrsta storitve *:</label>
+                            <select id="razlog" name="razlog" required>
+                                <option value="" disabled selected>-- Izberite storitev --</option>
+                                <option value="redni_servis">Redni servis (olje, filtri)</option>
+                                <option value="zavore">Popravilo zavornih sistemov</option>
+                                <option value="diagnostika">Računalniška diagnostika</option>
+                                <option value="pnevmatike">Menjava pnevmatik</option>
+                                <option value="nujno">Nujna pomoč na cesti / okvara</option>
+                                <option value="drugo">Drugo povpraševanje</option>
+                            </select>
+                        </p>
+
+                        <p class="form-group">
+                            <label for="sporocilo">Opišite težavo ali želeni termin *:</label>
+                            <textarea id="sporocilo" name="sporocilo" rows="6" cols="40" required placeholder="Napišite podrobnosti o okvari ali želeni datum servisa..."></textarea>
+                        </p>
+
+                        <p class="form-group checkbox-group">
+                            <input type="checkbox" id="strinjanje" name="strinjanje" required>
+                            <label for="strinjanje">Strinjam se z obdelavo osebnih podatkov za namen odgovora na povpraševanje. *</label>
+                        </p>
+                    </fieldset>
+
+                    <p class="form-actions">
+                        <button type="submit" class="btn btn-primary">Pošlji povpraševanje</button>
+                        <button type="reset" class="btn btn-secondary">Počisti obrazec</button>
+                    </p>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <hr>
+            <p><small>&copy; 2026 Avtoservis in pomoč na cesti Stjepan Kostanjevec s.p. Vse pravice pridržane.</small></p>
+        </div>
+    </footer>
+
+</body>
+</html>
